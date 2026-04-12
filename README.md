@@ -1,5 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jeel! 👋
 
+I'm an ICT student at **DA-IICT**, passionate about coding and learning new things.
+
+---
+
+### 🛠️ Skills
+
+- Python
+- C++
+
+### 🌱 Currently Learning
+
+- Web Development (HTML, CSS, JavaScript)
+
+---
+
+*Thanks for visiting my profile!*
 <!--
 **jeelaghera/jeelaghera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
