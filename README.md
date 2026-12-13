@@ -1,21 +1,10 @@
-# Hi, I'm Jeel! 👋
+# Hey, I'm Jeel Aghera! 
 
-I'm an ICT student at **DA-IICT**, passionate about coding and learning new things.
+### ICT Student | Developer | AI Enthusiast
 
----
+I'm a **second-year ICT student at DA-IICT**, passionate about building things with code, exploring new technologies, and constantly learning.
 
-### 🛠️ Skills
-
-- Python
-- C++
-
-### 🌱 Currently Learning
-
-- Web Development (HTML, CSS, JavaScript)
-
----
-
-*Thanks for visiting my profile!*
+I enjoy solving problems, experimenting with ideas, and turning them into real-world projects.
 <!--
 **jeelaghera/jeelaghera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
